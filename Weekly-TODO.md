@@ -10,8 +10,7 @@
 1. index component(year) 1월-12월 각각의 색상 표시
 2. index component(month) 1주-4주 각각의 색상 표시
 3. index component(week) 일-토 각각의 색상 표시
-
-8 Segment를 사용해서 연, 월, 주 별로 선택 가능
+- Segment를 사용해서 연, 월, 주 별로 선택 가능
 
 ## 토마스
 ### SharePhotoView 만들기
