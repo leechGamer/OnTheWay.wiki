@@ -7,11 +7,11 @@
 3 연 별(12달)로 나눠서 Pie Chart에 비율 표시
  
 4 index component를 출력하는 뷰 만들기
-5 index component(year) 1월~12월 각각의 색상 표시
-6 index component(month) 1주~4주 각각의 색상 표시
-7 index component(week) 일~토 각각의 색상 표시
+5 index component(year) 1월-12월 각각의 색상 표시
+6 index component(month) 1주-4주 각각의 색상 표시
+7 index component(week) 일-토 각각의 색상 표시
 
-8 Segment를 사용해서 년, 월, 주 별로 선택 가능
+8 Segment를 사용해서 연, 월, 주 별로 선택 가능
 
 ### 토마스
 - SharePhotoView 만들기
